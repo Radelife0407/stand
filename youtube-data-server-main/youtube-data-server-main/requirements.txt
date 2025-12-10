@@ -1,0 +1,8 @@
+asyncio
+sqlalchemy
+aiosqlite
+fastapi
+uvicorn[standard]
+dotenv
+jinja2
+aiohttp

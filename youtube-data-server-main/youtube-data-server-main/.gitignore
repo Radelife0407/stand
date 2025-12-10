@@ -1,0 +1,6 @@
+__pycache__
+res/data.db
+res/keys.txt
+venv
+.env
+res/backups
